@@ -1,64 +1,50 @@
 # Anurag Mathews
 
-Software engineer · Game dev · Cybersecurity apprentice  
-📍 Paramus, NJ · ✉️ anuragmat5@gmail.com  
-[LinkedIn](https://www.linkedin.com/in/anurag-mathews) · [GitHub](https://github.com/anurag-mathews)
+**Computer Science student at Boston University · AI engineering · Software development**  
+Paramus, New Jersey · [Email](mailto:anuragmat5@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anuragmathews)
 
----
+I build practical software across AI, web applications, and interactive experiences. I’m currently a Generative AI Engineer intern at Boston University’s Software & Application Innovation Lab, and I’m especially interested in work where security, usability, and AI meet.
 
-## About Me
-I'm a Computer Science undergraduate at Boston University (4.0 GPA) focused on full-stack projects, games, and problem solving. I enjoy building interactive experiences (game mods & Unity games), integrating APIs, and researching security / password behaviors. I balance academic rigor with hands-on projects and internships—particularly in game development and tooling.
+## Featured projects
 
----
+### [MoodyTunes](https://github.com/anurag-mathews/MoodyTunes)
+A Flask music-discovery app that recommends songs to match how you’re feeling.  
+[Try the app](https://moodytunes.pythonanywhere.com/)
 
-## Quick Snapshot
+### [BUJalwa](https://github.com/anurag-mathews/BUJalwa)
+A Flask website promoting BU Jalwa, Boston University’s competitive dance team. The project draws on research into motivations for collegiate competitive dance.  
+[Visit the site](https://bujalwa.pythonanywhere.com/)
 
-- **Education:** B.A. Computer Science, Boston University — expected May 2027 (GPA: 4.0).  
-- **Notable Internships:**  
-  - Video Game Developer Intern — *Studio Wildcard* (Jungle Mod for Minecraft).
-  - Software Engineer Intern — *Endgrate* (API integrations).  
-- **Research:** Password cracking research (published), achieved an 82.3% cracking rate when exploiting password reuse to demonstrate better password hygiene.
-- **Languages & Tools:** Java, Python (proficient); C, C#, JavaScript, C++; Git, APIs, MySQL, MongoDB, SQLite, Flask, Selenium, JSON.
+### [SightBoard](https://github.com/anurag-mathews/RAM-DS-X-Hackathon-ArtTrack)
+A browser-based sketchpad with drawing, erasing, fill, undo/redo, and image export. Its experimental tracking mode uses camera-based motion to guide the cursor; motion processing runs locally in the browser.  
+[Try SightBoard](https://sightboard.vercel.app/)
 
----
+## Experience
 
-## Featured Projects
-Links go to the repositories on my GitHub profile (public repos & highlights). See my full repo list on my GitHub.
+- **Generative AI Engineer Intern · Boston University Software & Application Innovation Lab** — Jun 2026–Present  
+  Connected LiteLLM directly to Langflow to streamline the agent pipeline, and led two interns in a literature review on safe deployment of AI agents in enterprise and higher-education settings.
+- **Research Assistant · Boston University** — Jun 2026–Present  
+  Researching systems of combinators, including the fixed-point combinator.
+- **Resident Assistant · Boston University Residence Hall Administration** — Aug 2025–Present  
+  Build a welcoming residential community, organize events, and support residents through conflict resolution.
+- **Contract Web Developer · Artoria Studio** — Jun 2025–Mar 2026  
+  Independently sourced and contracted a client, then built e-commerce features including authentication, email verification, an admin dashboard, Stripe payments, receipts, and waiver management.
+- **Minecraft Mod Developer · Studio Wildcard** — Jul 2023–Jun 2024  
+  Collaborated with game developers and graphic designers on a Minecraft mod.
+- **Software Engineer Intern · Endgrate** — Feb 2023–Sep 2023  
+  Built API integrations for importing and exporting business data, including integrations with Snapchat, SugarCRM, and Mailshake.
 
-### StudioWildCard — *Jungle Mod for Minecraft 1.16.5*  
-A Minecraft mod that introduces a custom Jungle biome, new blocks, entities, and tools. I led development tasks and collaborated with artists to integrate visuals and gameplay. (See `StudioWildCard` repo.) :contentReference[oaicite:9]{index=9} :contentReference[oaicite:10]{index=10}
+## Education & research
 
-### PuzzleRunner — *Puzzle Game (Unity / C#)*  
-A small 2D puzzle + platformer built during a hackathon where players assemble a level from puzzle pieces and traverse it. I led the 4-person team and built core gameplay in Unity.
+- **Boston University** — B.A. in Computer Science, 2024–2028
+- **Bergen County Technical High School – Teterboro** — High School Diploma in Computer Science, 2020–2024
+- Lead author of *[Exploring the Risks of Password Reuse across Websites of Different Importance](https://scholar.google.com/scholar?q=Exploring+the+Risks+of+Password+Reuse+across+Websites+of+Different+Importance)*, a peer-reviewed study analyzing password reuse across 62,000+ leaked credentials.
 
-### Test-2 / fifa / react_native_crash_course  
-Various smaller projects and experiments — front-end HTML prototypes, TypeScript experiments, a React Native crash-course repository. See individual repos for README and run instructions.
+## Skills & recognition
 
----
+**Languages:** Python, Java, JavaScript, C, C#, C++  
+**Tools & areas:** React.js, Flask, LiteLLM, Langflow, Stripe, API integrations, cloud storage, project management  
+**Recognition:** GIAC Foundational Cybersecurity Technologies (GFACT) · National Cyber Scholar with Honors (2023) · Artificial Intelligence Scholar  
+**Languages spoken:** English (native/bilingual), Hindi (limited working proficiency)
 
-## How I Work / What I Bring
-- **End-to-end delivery:** from prototyping (Unity, Flask) to integrations (APIs, data pipelines).  
-- **Collaboration:** experience talking directly with stakeholders (e.g., reporting to leadership) and coordinating with artists and engineers.  
-- **Research + engineering:** I combine experimental research (password cracking / data analysis) with practical engineering to make measurable impact.
----
-
-
-## Resume & Links
-- GitHub: https://github.com/anurag-mathews.  
-- LinkedIn: https://www.linkedin.com/in/anurag-mathews.  
-
----
-
-## What I’m Looking For
-Internships or early-career roles in software engineering, game development, or systems engineering where I can contribute to gameplay systems, backend integrations, or tooling. Open to collaboration on modding, Unity prototypes, or full-stack projects.
-
----
-
-## Want to hire, collaborate, or interview?
-Email: **anuragmat5@gmail.com** · 
-
----
-
-### Footer
-Thanks for stopping by — feel free to browse my repos or reach out for collabs, internships, or code reviews. I also build web applications for customers! 
-(Repo highlights pulled from my public GitHub profile.)
+[Browse all public repositories](https://github.com/anurag-mathews?tab=repositories) · [Get in touch](mailto:anuragmat5@gmail.com)
