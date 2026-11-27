@@ -1,12 +1,12 @@
 # Anurag Mathews
 
-**Computer Science student at Boston University · AI engineering · Software development**  
+**Mathematics & Computer Science student at Boston University · AI engineering · Software development**  
 Paramus, New Jersey · [Email](mailto:anuragmat5@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anuragmathews)
 
 I build practical software across AI, web applications, and interactive experiences. I’m currently a Generative AI Engineer intern at Boston University’s Software & Application Innovation Lab, and I’m especially interested in work where security, usability, and AI meet.
 
 ## Featured projects
-
+Some projects may be down if I forget to renew them.
 ### [MoodyTunes](https://github.com/anurag-mathews/MoodyTunes)
 A Flask music-discovery app that recommends songs to match how you’re feeling.  
 [Try the app](https://moodytunes.pythonanywhere.com/)
@@ -36,7 +36,7 @@ A browser-based sketchpad with drawing, erasing, fill, undo/redo, and image expo
 
 ## Education & research
 
-- **Boston University** — B.A. in Computer Science, 2024–2028
+- **Boston University** — B.A. in Mathematics & Computer Science, 2024–2028
 - **Bergen County Technical High School – Teterboro** — High School Diploma in Computer Science, 2020–2024
 - Lead author of *[Exploring the Risks of Password Reuse across Websites of Different Importance](https://scholar.google.com/scholar?q=Exploring+the+Risks+of+Password+Reuse+across+Websites+of+Different+Importance)*, a peer-reviewed study analyzing password reuse across 62,000+ leaked credentials.
 
